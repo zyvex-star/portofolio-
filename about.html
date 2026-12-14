@@ -1,1 +1,143 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="About ZYVEX, independent developer and digital explorer."><title>About — ZYVEX</title><link rel="icon" href="assets/zyvex-mark.svg"><link rel="stylesheet" href="styles.css"></head><body><div class="noise"></div><header class="site-header"><a class="brand" href="index.html"><img src="assets/zyvex-mark.svg" alt=""><span>ZYVEX<span class="brand-dot">.</span></span></a><button class="menu-toggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button><nav class="nav"><a href="index.html" data-i18n="navHome">Beranda</a><a class="active" href="about.html" data-i18n="navAbout">Tentang</a><a href="projects.html" data-i18n="navProjects">Proyek</a><a href="contact.html" data-i18n="navContact">Kontak</a></nav><div class="header-actions"><button class="lang-toggle">EN</button><button class="theme-toggle" aria-label="Toggle color theme">◐</button></div></header><main class="inner-page section-wrap"><div class="page-kicker">ABOUT / 01</div><h1 class="page-title" data-i18n="aboutTitle">Curious by nature.<br><em>Builder by choice.</em></h1><div class="about-layout"><div class="about-stamp"><img src="assets/zyvex-mark.svg" alt="ZYVEX mark"><span>INDEPENDENT<br>BY DESIGN</span></div><div class="about-copy"><span class="eyebrow">A LITTLE INTRODUCTION</span><p class="large-copy" data-i18n="aboutLead">ZYVEX adalah identitas personal untuk perjalanan mengeksplorasi teknologi, membangun produk digital, dan mengubah ide menjadi sesuatu yang bisa digunakan.</p><p data-i18n="aboutBody">Saya tertarik pada persimpangan antara software, desain, dan pengalaman pengguna. Setiap proyek menjadi ruang untuk belajar, bereksperimen, dan meningkatkan kualitas karya — satu iterasi dalam satu waktu.</p><p class="muted">No shortcuts. No unnecessary noise. Just thoughtful work.</p><div class="about-facts"><div><small>FOCUS</small><b>Software · AI · Web</b></div><div><small>APPROACH</small><b>Explore / Build / Improve</b></div><div><small>LOCATION</small><b>Indonesia</b></div></div></div></div></main><footer class="footer"><a class="brand" href="index.html"><img src="assets/zyvex-mark.svg" alt=""><span>ZYVEX<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> ZYVEX.</span><a href="projects.html">EXPLORE WORK ↗</a></footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="theme-color" content="#090b0b" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="About ZYVEX, independent developer and digital explorer."
+    />
+    <title>About — ZYVEX</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon-32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="assets/favicon-64.png"
+    />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    />
+    <script src="boot.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="splash" id="splash" aria-hidden="true">
+      <div class="splash-inner">
+        <div class="splash-logo">
+          <img src="assets/zyvex-mark.png" alt="" width="132" height="132" />
+        </div>
+        <div class="splash-word">
+          <span>Z</span><span>Y</span><span>V</span><span>E</span><span>X</span
+          ><span class="splash-dot">.</span>
+        </div>
+        <div class="splash-tag">INDEPENDENT DEVELOPER</div>
+        <div class="splash-bar"><i></i></div>
+      </div>
+    </div>
+
+    <div class="noise"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ZYVEX home"
+        ><img src="assets/zyvex-mark.png" alt="" width="34" height="34" /><span
+          >ZYVEX<span class="brand-dot">.</span></span
+        ></a
+      >
+      <nav class="nav" id="site-nav" aria-label="Menu utama">
+        <a href="index.html" data-i18n="navHome">Beranda</a>
+        <a
+          href="about.html"
+          class="active"
+          aria-current="page"
+          data-i18n="navAbout"
+          >Tentang</a
+        >
+        <a href="projects.html" data-i18n="navProjects">Proyek</a>
+        <a href="contact.html" data-i18n="navContact">Kontak</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" aria-label="Change language">
+          EN
+        </button>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+        >
+          <span class="theme-icon">◐</span>
+        </button>
+      </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <main class="inner-page section-wrap">
+      <div class="page-kicker">ABOUT / 01</div>
+      <h1 class="page-title" data-i18n="aboutTitle">
+        Curious by nature.<br /><em>Builder by choice.</em>
+      </h1>
+      <div class="about-layout">
+        <div class="about-stamp">
+          <img
+            src="assets/zyvex-mark.png"
+            alt="ZYVEX mark"
+            width="160"
+            height="160"
+          /><span>INDEPENDENT<br />BY DESIGN</span>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">A LITTLE INTRODUCTION</span>
+          <p class="large-copy" data-i18n="aboutLead">
+            ZYVEX adalah identitas personal untuk perjalanan mengeksplorasi
+            teknologi, membangun produk digital, dan mengubah ide menjadi
+            sesuatu yang bisa digunakan.
+          </p>
+          <p data-i18n="aboutBody">
+            Saya tertarik pada persimpangan antara software, desain, dan
+            pengalaman pengguna. Setiap proyek menjadi ruang untuk belajar,
+            bereksperimen, dan meningkatkan kualitas karya — satu iterasi dalam
+            satu waktu.
+          </p>
+          <p class="muted">
+            No shortcuts. No unnecessary noise. Just thoughtful work.
+          </p>
+          <div class="about-facts">
+            <div><small>FOCUS</small><b>Software · AI · Web</b></div>
+            <div><small>APPROACH</small><b>Explore / Build / Improve</b></div>
+            <div><small>LOCATION</small><b>Indonesia</b></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <a class="brand" href="index.html"
+        ><img src="assets/zyvex-mark.png" alt="" width="34" height="34" /><span
+          >ZYVEX<span class="brand-dot">.</span></span
+        ></a
+      ><span>© <span id="year"></span> ZYVEX.</span
+      ><a href="projects.html">EXPLORE WORK ↗</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
